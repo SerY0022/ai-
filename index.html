@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio — Premium</title>
+  <link rel="stylesheet" href="premium-style.css"/>
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg" aria-hidden="true">
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+    <div class="grid"></div>
+    <div class="floaters">
+      <span class="f f1"></span><span class="f f2"></span><span class="f f3"></span>
+      <span class="f f4"></span><span class="f f5"></span><span class="f f6"></span>
+    </div>
+  </div>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="avatar">
+        <img src="img/avatar.jpg" alt="Profil rasmi">
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">Mukhiddinov Sirojiddin</div>
+        <div class="brand-sub">Amaliy ishlar • Prezentatsiya • Logo • Jarayon</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#gallery">Gallery</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="top-actions">
+      <a class="chip-btn" href="https://t.me/Mukhiddinov_002" title="Aloqa">✉</a>
+      <button class="menu-btn chip-btn" id="menuBtn" aria-label="Menu">≡</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main class="wrap" id="home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="badge">🚀 koica shahrisabz</div>
+        <h1>Shaxsiy portfolio sahifa</h1>
+        <p>
+          Prezentatsiya, logo dizayn va ish jarayonini bitta chiroyli sahifada jamlang.
+          Pastdagi kartalarga rasmlarni qo‘ying — xuddi mockupdagidek ko‘rinadi.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">Boshlash →</a>
+          <a class="btn ghost" href="#gallery">Galleryni ko‘rish</a>
+        </div>
+        <div class="mini-stats">
+          <div class="stat"><div class="k">3</div><div class="t">bo‘lim</div></div>
+          <div class="stat"><div class="k">1</div><div class="t">sahifa</div></div>
+          <div class="stat"><div class="k">∞</div><div class="t">yangilash</div></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="glass-card">
+          <div class="gc-top">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <div class="gc-title">Portfolio Preview</div>
+          </div>
+          <div class="gc-body">
+            <div class="preview-line w80"></div>
+            <div class="preview-line w55"></div>
+            <div class="preview-line w70"></div>
+            <div class="preview-box"></div>
+            <div class="preview-row">
+              <div class="preview-pill"></div>
+              <div class="preview-pill"></div>
+              <div class="preview-pill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="grid2" id="projects">
+      <article class="card tilt" data-tilt>
+        <div class="card-top">
+          <div>
+            <h2>Taqdimotlarim</h2>
+            <p>Prezentatsiya rasmini joylang</p>
+          </div>
+          <span class="tag">Slides/PDF</span>
+        </div>
+
+        <div class="media">
+          <img src="img/presentation1.jpg" alt="Taqdimot rasm">
+        </div>
+
+        <div class="card-bottom">
+          <a class="btn small" href="#presentationEmbed">Prezentatsiyani joylash →</a>
+          <span class="muted">Pastda embed bor</span>
+        </div>
+      </article>
+
+      <article class="card tilt" data-tilt>
+        <div class="card-top">
+          <div>
+            <h2>Logo Dizayni</h2>
+            <p>Oldin/Yangi dizayn</p>
+          </div>
+          <span class="tag">Brand</span>
+        </div>
+
+        <div class="media">
+          <img src="img/logo2.png" alt="Logo dizayn rasm">
+        </div>
+
+        <div class="card-bottom">
+          <a class="btn small ghost" href="#gallery">Galleryga o‘tish →</a>
+          <span class="muted">Jarayon rasmlari pastda</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- PREMIUM EMBED BLOCK -->
+    <section class="embed-card" id="presentationEmbed">
+      <div class="embed-head">
+        <div>
+          <div class="embed-title">Prezentatsiyani joylash</div>
+          <div class="embed-sub">Google Slides embed linkni kiriting (Publish to the web → Embed)</div>
+        </div>
+
+        <div class="embed-actions">
+          <button class="btn small ghost" id="pasteEmbed">Paste</button>
+          <button class="btn small ghost" id="copyEmbed">Copy</button>
+          <button class="btn small" id="openFull">Full screen</button>
+        </div>
+      </div>
+
+      <div class="embed-inputs">
+        <input
+          id="embedLink"
+          class="embed-input"
+          placeholder="https://docs.google.com/presentation/d/e/XXXX/embed"
+        />
+        <button class="btn small" id="applyEmbed">Load</button>
+      </div>
+
+      <div class="embed-preview" id="embedPreview">
+        <div class="embed-empty">
+          Link kiriting va <b>Load</b> bosing — prezentatsiya shu yerda chiqadi.
+        </div>
+      </div>
+
+      <details class="embed-help">
+        <summary>Embed linkni qayerdan olaman?</summary>
+        <ol>
+          <li>Google Slides oching</li>
+          <li><b>File → Share → Publish to the web</b></li>
+          <li><b>Embed</b> ni tanlang → <b>Publish</b></li>
+          <li>Chiqqan iframe ichidan <b>src</b> dagi linkni oling (…/embed)</li>
+        </ol>
+      </details>
+    </section>
+
+    <!-- Gallery -->
+    <section class="card wide" id="gallery">
+      <div class="wide-head">
+        <div>
+          <h2>Ish Jarayoni</h2>
+          <p>3 ta yoki undan ko‘p rasm joylang</p>
+        </div>
+
+        <div class="wide-actions">
+          <label class="file-btn">
+            <input type="file" id="fileInput" accept="image/*" multiple hidden>
+            + Rasm(lar) tanlash
+          </label>
+          <button class="btn small ghost" id="clearGallery">Tozalash</button>
+        </div>
+      </div>
+
+      <div class="thumbs" id="thumbs">
+        <figure class="thumb">
+          <img src="img/logo3.png" alt="1-qadam">
+          <figcaption>1-qadam</figcaption>
+        </figure>
+        <figure class="thumb">
+          <img src="img/logo1.png" alt="2-qadam">
+          <figcaption>2-qadam</figcaption>
+        </figure>
+        <figure class="thumb">
+          <img src="img/logo2.png" alt="3-qadam">
+          <figcaption>3-qadam</figcaption>
+        </figure>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Yuklanmoqda…</span>
+          <span id="pct">0%</span>
+        </div>
+        <div class="progress">
+          <div class="bar" id="bar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="card wide" id="contact">
+      <div class="wide-head">
+        <div>
+          <h2>Aloqa</h2>
+          <p>Ma’lumotlarni o‘zingiz tahrir qilasiz</p>
+        </div>
+        <div class="wide-actions">
+          <button class="btn small ghost" id="copyLink">Portfolio linkni nusxa olish</button>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="label">Ism</div>
+          <div class="value" contenteditable="true">Sirojiddin</div>
+        </div>
+        <div class="contact-item">
+          <div class="label">Telegram</div>
+          <div class="value" contenteditable="true">https://t.me/Mukhiddinov_002</div>
+        </div>
+        <div class="contact-item">
+          <div class="label">GitHub Pages</div>
+          <div class="value" id="ghLink" contenteditable="true">https://username.github.io</div>
+        </div>
+        <div class="contact-item">
+          <div class="label">Email</div>
+          <div class="value" contenteditable="true">siroj-2017-ru@mail.ru</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> My Portfolio</span>
+      <span class="muted">Made with HTML • CSS • JS</span>
+    </footer>
+  </main>
+
+  <script src="premium-app2.js"></script>
+</body>
+</html>
